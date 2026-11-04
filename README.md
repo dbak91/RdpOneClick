@@ -21,7 +21,7 @@ Localisation now universal. (Prior was restricted to English).
 
 #### Path mode 
 
-**RdpAutoClick.exe "C:USERS\\BAKERDA\\Desktop\\Win10.rdp" Clipboard Drives**
+**RdpAutoClick.exe "C:USERS\\PC\\Desktop\\Win10.rdp" Clipboard Drives**
   
   
 This will pre-click checkboxes named 'Clipboard' and 'Drives' then connect
