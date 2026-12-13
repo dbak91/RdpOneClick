@@ -5,6 +5,9 @@
 Automates clicking through the new RDP security prompt to revert to the old 
 double-click-and-type UX.
 
+## Important Note
+There is a false positive by 1/69 of virus definition vendors on VirusTotal. This is almost certainly the use of shell function to create the final shortcut, a common tactic of malware that can create shortcuts to unintended .exes. Obviously the only .exe this creates a shortcut to is itself, which then opens mstsc.exe (I will look into changing the shortcut code to a cleaner implementation should it physically block anyone's use).
+
 ## Brief ## 
 Double click/ open the .exe with no paramaters to use the GUI set up wizard to configure and create an Auto-Rdp shortcut, else set up manually following instructions below.
 
